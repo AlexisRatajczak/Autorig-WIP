@@ -1,0 +1,15 @@
+{
+    "extends": "faceBase",
+    "module_label": "Face Eyelids",
+    "attributes": {
+        "side": {
+            "value": 1
+        },
+        "mainCtrlSize": {
+            "value": 1.0
+        },
+        "ribbonCtrlSize": {
+            "value": 0.25
+        }
+    }
+}

@@ -1,0 +1,84 @@
+{
+    "extends": "simpleBase",
+    "module_label": "Eye",
+    "sections": {
+        "Eye": {
+            "order": 16,
+            "collapsed": false
+        }
+    },
+    "attributes": {
+        "channelSettings": {"remove": true},
+        "baseName": {
+            "value": "Eye"
+        },
+        "noCtrl": {
+            "hidden": true
+        },
+        "simpleConnection": {
+            "hidden": true
+        },
+        "jointOrientation": {
+            "hidden": true,
+            "value": 2
+        },
+        "aimVector": {
+            "hidden": true
+        },
+        "upVector": {
+            "hidden": true
+        },
+
+        "upObject": {
+            "label": "Up Object",
+            "widget": "message",
+            "accept": "",
+            "order": 60,
+            "section": "Eye",
+            "tooltip": "Objet up de la contrainte d'aim : l'axe Up de l'œil se tourne vers sa position. N'importe quel objet (sélectionne-le puis Set) ; un guide est remplacé au build par son joint (ou son ctrl). Doit suivre la tête (ex : guide au-dessus de l'œil). Vide : up monde (Y), avec un warning.",
+            "at": "message"
+        },
+        "aimAxis": {
+            "label": "Aim Axis",
+            "widget": "vector",
+            "order": 61,
+            "section": "Eye",
+            "tooltip": "Axe local de l'œil (repère de son guide) qui vise le ctrl d'aim. Le guide d'aim est créé sur +Z.",
+            "at": "double3",
+            "value": [0.0, 0.0, 1.0]
+        },
+        "upAxis": {
+            "label": "Up Axis",
+            "widget": "vector",
+            "order": 62,
+            "section": "Eye",
+            "tooltip": "Axe local de l'œil tourné vers l'Up Object (ou le Y monde). Ne doit pas être parallèle à Aim Axis.",
+            "at": "double3",
+            "value": [0.0, 1.0, 0.0]
+        },
+        "aimCtrlShape": {
+            "label": "Aim Ctrl Shape",
+            "widget": "enum",
+            "order": 63,
+            "section": "Eye",
+            "tooltip": "Forme du ctrl d'aim (cible devant l'œil).",
+            "at": "enum",
+            "enumName": "target:locator:cross:sphere:circle:diamond",
+            "value": 0
+        },
+        "aimCtrlSize": {
+            "label": "Aim Ctrl Size",
+            "widget": "float",
+            "order": 64,
+            "section": "Eye",
+            "min": 0.01,
+            "tooltip": "Taille du ctrl d'aim.",
+            "at": "double",
+            "value": 1.0
+        },
+        "aimGuide": {
+            "hidden": true,
+            "at": "message"
+        }
+    }
+}

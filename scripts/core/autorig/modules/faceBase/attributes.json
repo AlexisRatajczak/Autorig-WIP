@@ -1,0 +1,126 @@
+{
+    "extends": "simpleBase",
+    "module_label": "Face",
+    "sections": {
+        "Face Ribbon": {
+            "order": 25,
+            "collapsed": false
+        }
+    },
+    "attributes": {
+        "noCtrl": {
+            "hidden": true
+        },
+        "simpleConnection": {
+            "hidden": true
+        },
+        "jointOrientation": {
+            "hidden": true,
+            "value": 2
+        },
+        "aimVector": {
+            "label": "Ribbon Aim Vector",
+            "tooltip": "Axe des joints et ctrls du ruban aligné sur la longueur de la surface (Ribbon Direction)."
+        },
+        "upVector": {
+            "label": "Ribbon Up Vector",
+            "tooltip": "Axe des joints et ctrls du ruban aligné sur la normale de la surface."
+        },
+        "shapeCtrl": {
+            "tooltip": "Forme des ctrls simples (un par guide). 'Default' garde la forme par défaut du module."
+        },
+
+        "mainCtrlShape": {
+            "label": "Main Shape",
+            "widget": "enum",
+            "order": 45,
+            "section": "Shape",
+            "tooltip": "Forme du ctrl principal (guide root), parent des ctrls simples.",
+            "at": "enum",
+            "enumName": "square:circle:cube:sphere:diamond:arrow:plus:pyramid",
+            "value": 0
+        },
+        "mainCtrlSize": {
+            "label": "Main Size",
+            "widget": "float",
+            "order": 45.5,
+            "section": "Shape",
+            "min": 0.01,
+            "tooltip": "Taille du ctrl principal.",
+            "at": "double",
+            "value": 1.5
+        },
+
+        "faceSurface": {
+            "label": "Ribbon Surface",
+            "widget": "message",
+            "accept": "nurbsSurface",
+            "order": 80,
+            "section": "Face Ribbon",
+            "tooltip": "Surface NURBS du ruban (sélectionne-la puis Set). Au build, une copie est skinnée aux joints simples et un ctrl + joint est attaché sur chaque segment. Vide : seulement les joints simples. Mirror : la surface R_ est prise si elle existe.",
+            "at": "message"
+        },
+        "ribbonDirection": {
+            "label": "Ribbon Direction",
+            "widget": "enum",
+            "order": 81,
+            "section": "Face Ribbon",
+            "tooltip": "Direction de la longueur du ruban sur la NURBS (segments comptés dans cette direction). Auto : la plus longue de U et V.",
+            "at": "enum",
+            "enumName": "Auto:U:V",
+            "value": 0
+        },
+        "ribbonPlacement": {
+            "label": "Placement",
+            "widget": "enum",
+            "order": 82,
+            "section": "Face Ribbon",
+            "tooltip": "Segment Centers : un ctrl + joint au milieu de chaque segment (spans). Isoparms : un sur chaque isoparm, extrémités comprises (spans + 1).",
+            "at": "enum",
+            "enumName": "Segment Centers:Isoparms",
+            "value": 0
+        },
+        "ribbonControlCount": {
+            "label": "Control Count",
+            "widget": "int",
+            "order": 83,
+            "section": "Face Ribbon",
+            "min": 0,
+            "max": 60,
+            "tooltip": "Nombre de ctrls + joints du ruban. 0 : selon les segments de la surface (Placement).",
+            "at": "long",
+            "value": 0
+        },
+        "ribbonSkinInfluences": {
+            "label": "Skin Influences",
+            "widget": "int",
+            "order": 84,
+            "section": "Face Ribbon",
+            "min": 1,
+            "max": 4,
+            "tooltip": "Nombre max de joints simples qui influencent chaque CV de la surface (1 = rigide par joint le plus proche).",
+            "at": "long",
+            "value": 2
+        },
+        "ribbonCtrlShape": {
+            "label": "Ribbon Ctrl Shape",
+            "widget": "enum",
+            "order": 85,
+            "section": "Face Ribbon",
+            "tooltip": "Forme des ctrls du ruban.",
+            "at": "enum",
+            "enumName": "sphere:circle:square:diamond:cube:plus",
+            "value": 0
+        },
+        "ribbonCtrlSize": {
+            "label": "Ribbon Ctrl Size",
+            "widget": "float",
+            "order": 86,
+            "section": "Face Ribbon",
+            "min": 0.01,
+            "tooltip": "Taille des ctrls du ruban.",
+            "at": "double",
+            "value": 0.4
+        }
+    }
+}

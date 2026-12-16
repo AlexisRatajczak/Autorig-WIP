@@ -1,0 +1,31 @@
+{
+    "extends": "limbClavicle",
+    "module_label": "Metacarpal",
+    "sections": {
+        "Correctives": {"remove": true}
+    },
+    "attributes": {
+        "correctives": {"remove": true},
+        "correctiveAngle": {"remove": true},
+        "correctiveCtrlSize": {"remove": true},
+        "correctiveGuides": {"remove": true},
+
+        "guide0Name": {
+            "tooltip": "Nom du 1er guide (base du métacarpe) : remplace son index dans les noms de joints et de ctrls (ex : L_Metacarpal_00_metacarpal_jnt). Vide : index.",
+            "value": "metacarpal"
+        },
+        "guide1Name": {
+            "tooltip": "Nom du 2e guide (knuckle) : remplace son index dans les noms de joints et de ctrls. Vide : index.",
+            "value": "knuckle"
+        },
+
+        "spaceSwitchTargets": {
+            "tooltip": "Guides ajoutés ici : espaces du space switch du ctrl FK (base du métacarpe)."
+        },
+        "stretchIk": {
+            "tooltip": "Stretch du métacarpe (attribut 'stretch' sur le ctrl IK) : la chaîne s'allonge quand le ctrl IK s'éloigne au-delà de sa longueur."
+        },
+
+        "shapeScale": {"value": 0.5}
+    }
+}

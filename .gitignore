@@ -1,0 +1,2 @@
+# Stubs Maya pour VS Code (réinstallables : mayapy -m pip install maya-stubs --target .vscode/maya-stubs)
+.vscode/maya-stubs/

@@ -1,0 +1,10 @@
+{
+    "extends": "limb",
+    "includes": ["correctiveBase/corrective_attributes.json"],
+    "module_label": "Arm",
+    "attributes": {
+        "guide0Name": {"value": "shoulder"},
+        "guide1Name": {"value": "elbow"},
+        "guide2Name": {"value": "wrist"}
+    }
+}

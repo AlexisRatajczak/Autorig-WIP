@@ -1,0 +1,117 @@
+{
+    "name": "FACS",
+    "description": "Facial Action Coding System - groupes et noms bases sur la FACS cheat sheet de Melinda Ozel. AU = Action Unit, AD = Action Descriptor. Separation L/R quand l'action peut etre asymetrique.",
+    "groups": [
+        {
+            "name": "BrowsForehead",
+            "shapes": [
+                {"name": "AU1_InnerBrowRaiser_L", "label": "AU1 - Inner Brow Raiser L"},
+                {"name": "AU1_InnerBrowRaiser_R", "label": "AU1 - Inner Brow Raiser R"},
+                {"name": "AU2_OuterBrowRaiser_L", "label": "AU2 - Outer Brow Raiser L"},
+                {"name": "AU2_OuterBrowRaiser_R", "label": "AU2 - Outer Brow Raiser R"},
+                {"name": "AU4_BrowLowerer_L", "label": "AU4 - Brow Lowerer L"},
+                {"name": "AU4_BrowLowerer_R", "label": "AU4 - Brow Lowerer R"}
+            ]
+        },
+        {
+            "name": "EyesCheeks",
+            "shapes": [
+                {"name": "AU5_UpperLidRaiser_L", "label": "AU5 - Upper Lid Raiser L"},
+                {"name": "AU5_UpperLidRaiser_R", "label": "AU5 - Upper Lid Raiser R"},
+                {"name": "AU6_CheekRaiser_L", "label": "AU6 - Cheek Raiser L"},
+                {"name": "AU6_CheekRaiser_R", "label": "AU6 - Cheek Raiser R"},
+                {"name": "AU7_LidTightener_L", "label": "AU7 - Lid Tightener L"},
+                {"name": "AU7_LidTightener_R", "label": "AU7 - Lid Tightener R"},
+                {"name": "AU45_Blink_L", "label": "AU45 - Blink L"},
+                {"name": "AU45_Blink_R", "label": "AU45 - Blink R"}
+            ]
+        },
+        {
+            "name": "NoseMidFace",
+            "shapes": [
+                {"name": "AU9_NoseWrinkler_L", "label": "AU9 - Nose Wrinkler L"},
+                {"name": "AU9_NoseWrinkler_R", "label": "AU9 - Nose Wrinkler R"},
+                {"name": "AU10_UpperLipRaiser_L", "label": "AU10 - Upper Lip Raiser L"},
+                {"name": "AU10_UpperLipRaiser_R", "label": "AU10 - Upper Lip Raiser R"},
+                {"name": "AU11_NasolabialFurrowDeepener_L", "label": "AU11 - Nasolabial Furrow Deepener L"},
+                {"name": "AU11_NasolabialFurrowDeepener_R", "label": "AU11 - Nasolabial Furrow Deepener R"},
+                {"name": "AU38_NostrilDilator_L", "label": "AU38 - Nostril Dilator L"},
+                {"name": "AU38_NostrilDilator_R", "label": "AU38 - Nostril Dilator R"},
+                {"name": "AU39_NostrilCompressor_L", "label": "AU39 - Nostril Compressor L"},
+                {"name": "AU39_NostrilCompressor_R", "label": "AU39 - Nostril Compressor R"}
+            ]
+        },
+        {
+            "name": "LipCorners",
+            "shapes": [
+                {"name": "AU12_LipCornerPuller_L", "label": "AU12 - Lip Corner Puller L"},
+                {"name": "AU12_LipCornerPuller_R", "label": "AU12 - Lip Corner Puller R"},
+                {"name": "AU13_SharpLipPuller_L", "label": "AU13 - Sharp Lip Puller L"},
+                {"name": "AU13_SharpLipPuller_R", "label": "AU13 - Sharp Lip Puller R"},
+                {"name": "AU14_Dimpler_L", "label": "AU14 - Dimpler L"},
+                {"name": "AU14_Dimpler_R", "label": "AU14 - Dimpler R"},
+                {"name": "AU15_LipCornerDepressor_L", "label": "AU15 - Lip Corner Depressor L"},
+                {"name": "AU15_LipCornerDepressor_R", "label": "AU15 - Lip Corner Depressor R"},
+                {"name": "AU18_LipPucker", "label": "AU18 - Lip Pucker"},
+                {"name": "AU20_LipStretcher_L", "label": "AU20 - Lip Stretcher L"},
+                {"name": "AU20_LipStretcher_R", "label": "AU20 - Lip Stretcher R"}
+            ]
+        },
+        {
+            "name": "Lips",
+            "shapes": [
+                {"name": "AU8_LipsTowardEachOther", "label": "AU8 - Lips Toward Each Other"},
+                {"name": "AU22_LipFunneler", "label": "AU22 - Lip Funneler"},
+                {"name": "AU23_LipTightener_L", "label": "AU23 - Lip Tightener L"},
+                {"name": "AU23_LipTightener_R", "label": "AU23 - Lip Tightener R"},
+                {"name": "AU24_LipPresser_L", "label": "AU24 - Lip Presser L"},
+                {"name": "AU24_LipPresser_R", "label": "AU24 - Lip Presser R"},
+                {"name": "AU28_LipsSuck_Upper", "label": "AU28 - Lips Suck Upper"},
+                {"name": "AU28_LipsSuck_Lower", "label": "AU28 - Lips Suck Lower"}
+            ]
+        },
+        {
+            "name": "LowerLipChin",
+            "shapes": [
+                {"name": "AU16_LowerLipDepressor_L", "label": "AU16 - Lower Lip Depressor L"},
+                {"name": "AU16_LowerLipDepressor_R", "label": "AU16 - Lower Lip Depressor R"},
+                {"name": "AU17_ChinRaiser", "label": "AU17 - Chin Raiser"}
+            ]
+        },
+        {
+            "name": "Jaw",
+            "shapes": [
+                {"name": "AU26_JawDrop", "label": "AU26 - Jaw Drop"},
+                {"name": "AU27_MouthStretch", "label": "AU27 - Mouth Stretch"},
+                {"name": "AD29_JawThrust", "label": "AD29 - Jaw Thrust"},
+                {"name": "AD30_JawSideways_L", "label": "AD30 - Jaw Sideways L"},
+                {"name": "AD30_JawSideways_R", "label": "AD30 - Jaw Sideways R"},
+                {"name": "AU31_JawClencher_L", "label": "AU31 - Jaw Clencher L"},
+                {"name": "AU31_JawClencher_R", "label": "AU31 - Jaw Clencher R"}
+            ]
+        },
+        {
+            "name": "Misc",
+            "shapes": [
+                {"name": "AU21_NeckTightener_L", "label": "AU21 - Neck Tightener L"},
+                {"name": "AU21_NeckTightener_R", "label": "AU21 - Neck Tightener R"},
+                {"name": "AU25_LipsPart", "label": "AU25 - Lips Part"}
+            ]
+        },
+        {
+            "name": "ActionDescriptors",
+            "shapes": [
+                {"name": "AD19_TongueShow", "label": "AD19 - Tongue Show"},
+                {"name": "AD32_Bite_Upper", "label": "AD32 - Bite Upper"},
+                {"name": "AD32_Bite_Lower", "label": "AD32 - Bite Lower"},
+                {"name": "AD33_Blow", "label": "AD33 - Blow"},
+                {"name": "AD34_Puff_L", "label": "AD34 - Puff L"},
+                {"name": "AD34_Puff_R", "label": "AD34 - Puff R"},
+                {"name": "AD35_Suck_L", "label": "AD35 - Suck L"},
+                {"name": "AD35_Suck_R", "label": "AD35 - Suck R"},
+                {"name": "AD36_Bulge_L", "label": "AD36 - Bulge L"},
+                {"name": "AD36_Bulge_R", "label": "AD36 - Bulge R"}
+            ]
+        }
+    ]
+}

@@ -1,0 +1,65 @@
+{
+    "extends": "simpleBase",
+    "module_label": "Tweaker",
+    "sections": {
+        "Tweaker": {
+            "order": 25,
+            "collapsed": false
+        }
+    },
+    "attributes": {
+        "noCtrl": {
+            "hidden": true
+        },
+        "simpleConnection": {
+            "hidden": true
+        },
+        "offsetGroup": {
+            "hidden": true,
+            "value": 1
+        },
+        "jointOrientation": {
+            "hidden": true,
+            "value": 2
+        },
+        "aimVector": {
+            "hidden": true
+        },
+        "upVector": {
+            "hidden": true
+        },
+        "baseName": {
+            "value": "Tweaker"
+        },
+
+        "attach": {
+            "label": "Attach",
+            "widget": "bool",
+            "order": 70,
+            "section": "Tweaker",
+            "tooltip": "Valeur par défaut de l'attribut 'attach' du ctrl (switch animable 0 - 1). On : le ctrl et son joint suivent le petit NURBS (follicule). Off : ils restent sous le parent du module.",
+            "at": "bool",
+            "value": 1
+        },
+        "surfaceSize": {
+            "label": "Surface Size",
+            "widget": "float",
+            "order": 71,
+            "section": "Tweaker",
+            "min": 0.001,
+            "tooltip": "Taille du petit NURBS carré créé sur le guide.",
+            "at": "double",
+            "value": 1.0
+        },
+        "surfaceAxis": {
+            "label": "Surface Normal",
+            "widget": "enum",
+            "order": 72,
+            "section": "Tweaker",
+            "tooltip": "Axe du guide qui donne la normale du NURBS (le NURBS est à plat dans les deux autres axes du guide).",
+            "at": "enum",
+            "enumName": "X:Y:Z",
+            "value": 2
+        }
+    }
+}

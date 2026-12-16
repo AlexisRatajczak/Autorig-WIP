@@ -1,0 +1,67 @@
+{
+    "extends": "simpleBase",
+    "module_label": "Corrective",
+    "sections": {
+        "Correctives": {
+            "order": 25,
+            "collapsed": false
+        }
+    },
+    "attributes": {
+        "noCtrl": {
+            "hidden": true
+        },
+        "simpleConnection": {
+            "hidden": true
+        },
+        "offsetGroup": {
+            "hidden": true
+        },
+        "jointOrientation": {
+            "hidden": true,
+            "value": 2
+        },
+        "aimVector": {
+            "hidden": true
+        },
+        "upVector": {
+            "hidden": true
+        },
+        "spaceSwitchTargets": {
+            "hidden": true
+        },
+        "baseName": {
+            "value": "Corrective"
+        },
+
+        "guide0Name": {
+            "label": "Guide 1 Name",
+            "widget": "string",
+            "order": 32,
+            "section": "General",
+            "tooltip": "Nom du 1er corrective : remplace son index dans les noms (ex : L_Corrective_00_in_ctrl). Vide : index.",
+            "dt": "string",
+            "value": "in"
+        },
+        "guide1Name": {
+            "label": "Guide 2 Name",
+            "widget": "string",
+            "order": 33,
+            "section": "General",
+            "tooltip": "Nom du 2e corrective : remplace son index dans les noms. Vide : index.",
+            "dt": "string",
+            "value": "out"
+        },
+
+        "correctiveCtrlSize": {
+            "label": "Ctrl Size",
+            "widget": "float",
+            "order": 70,
+            "section": "Correctives",
+            "min": 0.01,
+            "tooltip": "Taille des ctrls de correctives. Chaque ctrl est sous un groupe '_rbf_grp' (à piloter par un RBF) et suit le joint du guide parent (position + rotation).",
+            "at": "double",
+            "value": 0.3
+        }
+    }
+}

@@ -1,0 +1,47 @@
+{
+    "sections": {
+        "Correctives": {
+            "order": 29,
+            "collapsed": true
+        }
+    },
+    "attributes": {
+        "correctives": {
+            "label": "Create Correctives",
+            "widget": "bool",
+            "order": 170,
+            "section": "Correctives",
+            "tooltip": "Crée les guides de correctives (losange rose + aiguille) autour des joints du membre. Au build : un ctrl + joint par corrective (sous un '_rbf_grp'), qui suit la rotation du joint de la main chain (switch IK/FK) et la position du joint du ruban le plus proche (Use Ribbon), et un RBF par joint corrigé avec une pose par direction (rest + in / out / up / down...).",
+            "at": "bool",
+            "value": 0
+        },
+        "correctiveAngle": {
+            "label": "Pose Angle",
+            "widget": "float",
+            "order": 171,
+            "section": "Correctives",
+            "visible_when": {"attr": "correctives", "equals": 1},
+            "min": 1.0,
+            "max": 180.0,
+            "tooltip": "Angle (degrés) des poses du RBF : le joint tourné de cet angle vers la direction de chaque corrective.",
+            "at": "double",
+            "value": 90.0
+        },
+        "correctiveCtrlSize": {
+            "label": "Ctrl Size",
+            "widget": "float",
+            "order": 172,
+            "section": "Correctives",
+            "visible_when": {"attr": "correctives", "equals": 1},
+            "min": 0.01,
+            "tooltip": "Taille des ctrls de correctives.",
+            "at": "double",
+            "value": 0.3
+        },
+        "correctiveGuides": {
+            "hidden": true,
+            "at": "message",
+            "multi": true
+        }
+    }
+}

@@ -1,0 +1,101 @@
+{
+    "extends": "tweakerBase",
+    "module_label": "Tweaker Curve",
+    "sections": {
+        "Tweaker Curve": {
+            "order": 26,
+            "collapsed": false
+        }
+    },
+    "attributes": {
+        "baseName": {
+            "value": "TweakerCurve"
+        },
+        "shapeCtrl": {
+            "tooltip": "Forme des ctrls des tweakers (un par guide pilote). 'Default' garde la forme par défaut du module."
+        },
+        "attach": {
+            "tooltip": "Valeur par défaut de l'attribut 'attach' des ctrls des tweakers (switch animable 0 - 1). On : chaque tweaker suit son petit NURBS (follicule), et la courbe, la chaîne IK et les ctrls de la courbe suivent. Off : ils restent sous le ctrl principal."
+        },
+
+        "mainCtrlShape": {
+            "label": "Main Shape",
+            "widget": "enum",
+            "order": 45,
+            "section": "Shape",
+            "tooltip": "Forme du ctrl principal (guide root), parent de tous les ctrls du module.",
+            "at": "enum",
+            "enumName": "square:circle:cube:sphere:diamond:arrow:plus:pyramid",
+            "value": 0
+        },
+        "mainCtrlSize": {
+            "label": "Main Size",
+            "widget": "float",
+            "order": 45.5,
+            "section": "Shape",
+            "min": 0.01,
+            "tooltip": "Taille du ctrl principal.",
+            "at": "double",
+            "value": 1.5
+        },
+
+        "ikJointCount": {
+            "label": "IK Joint Count",
+            "widget": "int",
+            "order": 80,
+            "section": "Tweaker Curve",
+            "min": 2,
+            "max": 60,
+            "tooltip": "Nombre de joints de la chaîne spline IK, répartis régulièrement le long de la courbe. Un ctrl + joint (skin) suit chacun.",
+            "at": "long",
+            "value": 7
+        },
+        "curveStretch": {
+            "label": "Stretch",
+            "widget": "bool",
+            "order": 82,
+            "section": "Tweaker Curve",
+            "tooltip": "Valeur par défaut de l'attribut 'stretch' du ctrl principal (0 - 1). On : la chaîne IK s'étire avec la longueur de la courbe (les ctrls restent répartis sur toute la courbe, ils glissent et s'espacent avec elle). Off : longueurs fixes (espacement constant, le bout de la chaîne n'atteint plus forcément le bout de la courbe).",
+            "at": "bool",
+            "value": 1
+        },
+        "curveSquash": {
+            "label": "Squash",
+            "widget": "bool",
+            "order": 82.2,
+            "section": "Tweaker Curve",
+            "tooltip": "Valeur par défaut de l'attribut 'squash' du ctrl principal (0 - 1) : les joints de skin s'amincissent quand la chaîne s'étire et s'épaississent quand elle se compresse (volume conservé, scale Y / Z).",
+            "at": "bool",
+            "value": 0
+        },
+        "tentacleAttributes": {
+            "label": "Tentacle Attributes",
+            "widget": "bool",
+            "order": 82.5,
+            "section": "Tweaker Curve",
+            "tooltip": "Attributs de tentacule sur le ctrl principal (twist, bend, curl, wave), qui tournent les ctrls de la courbe et s'additionnent le long de leur chaîne FK.",
+            "at": "bool",
+            "value": 1
+        },
+        "tweakCtrlShape": {
+            "label": "Curve Ctrl Shape",
+            "widget": "enum",
+            "order": 83,
+            "section": "Tweaker Curve",
+            "tooltip": "Forme des ctrls qui suivent la chaîne IK.",
+            "at": "enum",
+            "enumName": "circle:sphere:square:diamond:cube:plus",
+            "value": 0
+        },
+        "tweakCtrlSize": {
+            "label": "Curve Ctrl Size",
+            "widget": "float",
+            "order": 84,
+            "section": "Tweaker Curve",
+            "min": 0.01,
+            "tooltip": "Taille des ctrls qui suivent la chaîne IK.",
+            "at": "double",
+            "value": 0.3
+        }
+    }
+}

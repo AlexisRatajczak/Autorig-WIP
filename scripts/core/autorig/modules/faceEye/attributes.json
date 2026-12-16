@@ -1,0 +1,9 @@
+{
+    "extends": "eye",
+    "module_label": "Face Eye",
+    "attributes": {
+        "side": {
+            "value": 1
+        }
+    }
+}

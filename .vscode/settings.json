@@ -1,0 +1,19 @@
+{
+    // Interpréteur : le Python de Maya 2026 (mêmes versions de modules que dans Maya).
+    "python.defaultInterpreterPath": "C:\\Program Files\\Autodesk\\Maya2026\\bin\\mayapy.exe",
+
+    // Chemins d'import pour Pylance :
+    //   scripts                 -> 'from api import ...', 'from core ...' (comme le sys.path de Maya)
+    //   .                       -> 'scripts.core...' (imports du registry)
+    //   .vscode/maya-stubs      -> maya-stubs (autocomplétion maya.cmds / mel / OpenMaya)
+    //   site-packages de Maya   -> PySide6, shiboken6, modules Python de Maya
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}/scripts",
+        "${workspaceFolder}",
+        "${workspaceFolder}/.vscode/maya-stubs",
+        "C:/Program Files/Autodesk/Maya2026/Python/Lib/site-packages"
+    ],
+
+    "python.analysis.typeCheckingMode": "off",
+    "python.analysis.indexing": true
+}

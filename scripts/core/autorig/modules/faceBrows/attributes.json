@@ -1,0 +1,9 @@
+{
+    "extends": "faceBase",
+    "module_label": "Face Brows",
+    "attributes": {
+        "side": {
+            "value": 1
+        }
+    }
+}
